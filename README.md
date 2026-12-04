@@ -1,6 +1,6 @@
 <h1 align="center">Software Architect & Full-Stack Engineer — Driving product lifecycle from technical architecture to business strategy</h1>
 
-<h3 align="center"> 🔥 Development Continuity & Streaks ⚙️</h3>
+<h3 align="center">🔥 Development Continuity & Streaks ⚙️</h3>
 
 <p align="center">
   <a href="https://github.com/NietoDeveloper?tab=repositories">
@@ -34,28 +34,28 @@
 
 ---
 
-<h2 align="center">🚀 Active Projects</h2>
-
-<div align="center">
-
-| Project | Core Stack | Status | Purpose |
-|---------|------------|--------|---------|
-| [Digital Twin DT](https://digitaltwindt.vercel.app/) | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟢 MVP Ready | 🐳 Digital Twin DT: turn video + photos into sharp 3D digital twins.  Real-time industrial monitoring |
-| [Drone DT](https://dronedt.vercel.app/) | `MERN` `TS` `Docker` `AWS` | 🟢 MVP Ready | E-Commerce and store for Drone Factory |
-| [Emerald DT](https://emeralddt.vercel.app/en) | `Next.js` `TS` `Docker` `AWS` | 🟢 MVP Ready | High-Value Asset Management & E-Commerce |
-| Eduplattaform DT | `Next.js` `TS` `Node.js` `AWS` | 🔵 Architecture | Educational and Scalable DT Platform |
-
-</div>
-
----
-
 <h2 align="center">🏢 In Production</h2>
 
 <div align="center">
 
 | Project | Core Stack | Status | Purpose |
-|---------|------------|--------|---------|
-| [Software DT](https://www.softwaredt.com/) | `React` `Node.js` `Tailwind` `AWS` `Docker` `Vercel` `Cloudflare` `Resend` `WOMPI` `Railway` | 🟢 Production | Software Company & Architecture Systems |
+| :--- | :--- | :---: | :--- |
+| **[Software DT](https://www.softwaredt.com/)** | `React` `Node.js` `Tailwind` `AWS` `Docker` `Vercel` `Cloudflare` `Resend` `WOMPI` `Railway` | 🟢 Production | Enterprise Software Company & Architecture Systems |
+| **[Digital Twin DT](https://digitaltwindt.vercel.app/)** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟢 Production | 🐳 🪞 Digital Twin DT: Turn video + photos into sharp 3D digital twins & real-time industrial monitoring |
+
+</div>
+
+---
+
+<h2 align="center">🚀 Active Projects</h2>
+
+<div align="center">
+
+| Project | Core Stack | Status | Purpose |
+| :--- | :--- | :---: | :--- |
+| **Eduplattaform DT** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟡 In Construction | 🐳 Scalable Educational & Digital Twin Platform |
+| **[Drone DT](https://dronedt.vercel.app/)** | `MERN` `TS` `Docker` `AWS` | 🟢 MVP Ready | E-Commerce & Store for Industrial Drone Factory |
+| **[Emerald DT](https://emeralddt.vercel.app/en)** | `Next.js` `TS` `Docker` `AWS` | 🟢 MVP Ready | High-Value Asset Management & E-Commerce |
 
 </div>
 
@@ -70,16 +70,16 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NietoDeveloper&theme=github_dark" alt="Repos per Language Dark" />
 </p>
 
-<table align="center" style="border-collapse: collapse;">
+<table align="center">
   <tr>
-    <th align="center" style="color: #FFD700; padding: 10px;">Backend & Core</th>
-    <th align="center" style="color: #FFD700; padding: 10px;">Frontend & Styling</th>
-    <th align="center" style="color: #FFD700; padding: 10px;">Cloud, DevOps & Tools</th>
+    <th align="center">Backend & Core</th>
+    <th align="center">Frontend & Styling</th>
+    <th align="center">Cloud, DevOps & Tools</th>
   </tr>
   <tr>
-    <td align="center" style="padding: 15px;"><img src="https://skillicons.dev/icons?i=cpp,python,nodejs,express,mongodb,postgres,mysql,js" height="50" style="transition: all 0.3s ease; cursor: pointer; filter: drop-shadow(0px 0px 2px rgba(255,215,0,0.2));" onmouseover="this.style.transform='scale(1.15)'; this.style.filter='drop-shadow(0px 0px 8px #FFD700)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0px 0px 2px rgba(255,215,0,0.2))';" /></td>
-    <td align="center" style="padding: 15px;"><img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,css" height="50" style="transition: all 0.3s ease; cursor: pointer; filter: drop-shadow(0px 0px 2px rgba(255,215,0,0.2));" onmouseover="this.style.transform='scale(1.15)'; this.style.filter='drop-shadow(0px 0px 8px #FFD700)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0px 0px 2px rgba(255,215,0,0.2))';" /></td>
-    <td align="center" style="padding: 15px;"><img src="https://skillicons.dev/icons?i=aws,docker,vercel,railway,cloudflare,github,cursor" height="50" style="transition: all 0.3s ease; cursor: pointer; filter: drop-shadow(0px 0px 2px rgba(255,215,0,0.2));" onmouseover="this.style.transform='scale(1.15)'; this.style.filter='drop-shadow(0px 0px 8px #FFD700)';" onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0px 0px 2px rgba(255,215,0,0.2))';" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=cpp,python,nodejs,express,mongodb,postgres,mysql,js" height="50" alt="Backend & Core Stack" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,css" height="50" alt="Frontend & Styling Stack" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=aws,docker,vercel,railway,cloudflare,github,cursor" height="50" alt="Cloud, DevOps & Tools Stack" /></td>
   </tr>
 </table>
 
@@ -91,19 +91,19 @@
 
 - **Software Engineering & Architecture:** Full-Stack Architect specialized in high-performance MERN ecosystems, microservices organization, and robust database design (PostgreSQL, MySQL, and dual-cluster MongoDB). Recognized as **#1 in Colombia** on committers.top (Rank S+) with elite commit continuity and production-ready standards.
 - **Core Technical Stack & Mastery:** 
-  * **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux.
-  * **Backend & Real-Time:** C++, Python, Node.js, Express.js, WebSockets, Socket.io, RESTful APIs.
-  * **Cloud, DevOps & Tooling:** Docker, AWS, Vercel, Railway, Git, Linux environments.
+  - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Zustand, Redux.
+  - **Backend & Real-Time:** C++, Python, Node.js, Express.js, WebSockets, Socket.io, RESTful APIs.
+  - **Cloud, DevOps & Tooling:** Docker, AWS, Vercel, Railway, Git, Linux environments.
 - **Engineering Focus & Digital Twins:** Specializing in low-latency industrial dashboards, secure role-based access control (RBAC), real-time inventory and sales tracking, and scalable Digital Twin video processing architectures.
-- **Industrial & Production Ecosystems:** Creator of enterprise platforms operating live in production—including **Software DT** (enterprise bookings and business management), **Drone DT** (industrial drone e-commerce and multi-panel administrative dashboards), and **Emerald DT** (high-value asset management ecosystems).
+- **Industrial & Production Ecosystems:** Creator of enterprise platforms operating live in production—including **Software DT** (enterprise bookings and business management), **Digital Twin DT** (3D reconstruction and real-time industrial monitoring), **Drone DT** (industrial drone e-commerce and multi-panel administrative dashboards), and **Emerald DT** (high-value asset management ecosystems).
 - **Methodology & Execution:** Driven by strict execution standards, automated CI/CD pipelines, containerized deployments, and robust state management to bridge complex backend data orchestration with Tesla/SpaceX-inspired responsive UI/UX.
 
-<br>
+<br />
 
 <h3 align="center">
   <b>"Building scalable systems with 100% discipline. Code that scales, architecture that lasts."</b>
 </h3>
 
 <p align="center">
-  <strong>Last Updated: December 1, 2026</strong>
+  <strong>Last Updated: December 4, 2026</strong>
 </p>
