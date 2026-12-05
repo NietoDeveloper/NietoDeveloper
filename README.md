@@ -17,18 +17,6 @@
 </p>
 
 <p align="center">
-  <a href="https://committers.top/colombia#NietoDeveloper">
-    <img src="https://user-badge.committers.top/colombia/NietoDeveloper.svg" alt="Committers Top Colombia" />
-  </a>
-  <a href="https://committers.top/colombia#NietoDeveloper">
-    <img src="https://user-badge.committers.top/colombia_public/NietoDeveloper.svg" alt="Committers Top Public" />
-  </a>
-  <a href="https://committers.top/colombia#NietoDeveloper">
-    <img src="https://user-badge.committers.top/colombia_private/NietoDeveloper.svg" alt="Committers Top Private" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/GITHUB_RANK-S%2b-FFD700?style=for-the-badge&labelColor=000000&logo=github&logoColor=FFD700" alt="Rank S Plus Notorio" height="150" />
 </p>
 
