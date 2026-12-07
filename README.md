@@ -58,7 +58,8 @@
 <!-- 2. Repositorios y porcentaje por lenguaje - Tema GitHub Dark -->
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NietoDeveloper&theme=github_dark" alt="Repos per Language Dark" height="185" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NietoDeveloper&layout=compact&theme=dark&bg_color=000000&title_color=FFD700&text_color=DCDCDC&border_color=30363D&hide_border=false" alt="Most Used Languages %" height="185" />
+  img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NietoDeveloper&theme=github_dark" alt="Repos per Language Dark" height="185" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NietoDeveloper&theme=github_dark" alt="Most Commit Language %" height="185" />
 </p>
 
 <table align="center">
