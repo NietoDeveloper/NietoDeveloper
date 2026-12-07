@@ -28,7 +28,7 @@
 
 | Project | Core Stack | Status | Purpose |
 | :--- | :--- | :---: | :--- |
-| **[Software DT](https://www.softwaredt.com/)** | `React` `Node.js` `Tailwind` `AWS` `Docker` `Vercel` `Cloudflare` `Resend` `WOMPI` `Railway` | 🟢 Production | Enterprise Software Company & Architecture Systems |
+| **[Software DT](https://www.softwaredt.com/)** | `React` `Node.js` `Tailwind` `AWS` `Docker` `Vercel` `Cloudflare` `Resend` `WOMPI` `Railway` | 🟢 Production | 🏢 ⚙️ Enterprise Software Company & Architecture Systems |
 | **[Digital Twin DT](https://digitaltwindt.vercel.app/)** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟢 Production | 🐳 🪞 Digital Twin DT: Turn video + photos into sharp 3D digital twins & real-time industrial monitoring |
 
 </div>
@@ -41,9 +41,11 @@
 
 | Project | Core Stack | Status | Purpose |
 | :--- | :--- | :---: | :--- |
-| **Eduplattaform DT** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟡 In Construction | 🐳 Scalable Educational & Digital Twin Platform |
-| **[Drone DT](https://dronedt.vercel.app/)** | `MERN` `TS` `Docker` `AWS` | 🟢 MVP Ready | E-Commerce & Store for Industrial Drone Factory |
-| **[Emerald DT](https://emeralddt.vercel.app/en)** | `Next.js` `TS` `Docker` `AWS` | 🟢 MVP Ready | High-Value Asset Management & E-Commerce |
+| **Eduplattaform DT** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🟡 In Construction | 🐳 🎓 Scalable Educational & Digital Twin Platform |
+| **[Drone DT](https://dronedt.vercel.app/)** | `MERN` `TS` `Docker` `AWS` | 🟢 MVP Ready | 🐳 🚁 E-Commerce & Store for Industrial Drone Factory |
+| **[Emerald DT](https://emeralddt.vercel.app/en)** | `Next.js` `TS` `Docker` `AWS` | 🟢 MVP Ready | 🐳 💎 High-Value Asset Management & E-Commerce |
+| **Radar Drone DT** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🔵 In Architecture | 🐳 📡 Multi-Altitude Drone Detection & Tracking Radar System |
+| **Face Detect DT** | `MERN` `TS` `C++` `Python` `Docker` `AWS` `Vercel` `Railway` `Resend` `WOMPI` `Atlas` `Cloudflare` | 🔵 In Architecture | 🐳 🎯 Multi-Distance Image-Based Facial Recognition & Identification System |
 
 </div>
 
@@ -53,9 +55,10 @@
 
 <br />
 
-<!-- 2. Repositorios por lenguaje - Tema GitHub Dark (Negro puro minimalista) -->
+<!-- 2. Repositorios y porcentaje por lenguaje - Tema GitHub Dark -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NietoDeveloper&theme=github_dark" alt="Repos per Language Dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NietoDeveloper&theme=github_dark" alt="Repos per Language Dark" height="185" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NietoDeveloper&layout=compact&theme=dark&bg_color=000000&title_color=FFD700&text_color=DCDCDC&border_color=30363D&hide_border=false" alt="Most Used Languages %" height="185" />
 </p>
 
 <table align="center">
@@ -93,5 +96,5 @@
 </h3>
 
 <p align="center">
-  <strong>Last Updated: December 4, 2026</strong>
+  <strong>Last Updated: December 8, 2026</strong>
 </p>
