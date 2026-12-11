@@ -95,5 +95,5 @@
 </h3>
 
 <p align="center">
-  <strong>Last Updated: December 10, 2026</strong>
+  <strong>Last Updated: December 13, 2026</strong>
 </p>
